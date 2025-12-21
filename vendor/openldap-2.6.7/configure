@@ -3156,7 +3156,7 @@ if test "${with_fetch+set}" = set; then :
 	ol_with_fetch="$ol_arg"
 
 else
-  	ol_with_fetch="auto"
+  	ol_with_fetch="no"
 fi
 # end --with-fetch
 
